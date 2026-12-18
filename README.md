@@ -2,7 +2,7 @@
 
 **Data center operations · Networking · Cybersecurity**
 
-Hi, I’m Enny. My background includes working as a Data Center Technician at Google and supporting users and systems in IT help desk roles. I build labs around questions I’d want to answer before handing off a rack or escalating a security alert.
+Hi, I’m Enny. I build hands-on labs to explore how networks fail, how to spot suspicious activity in logs and how to automate routine checks.
 
 ## Two investigations to start with
 
@@ -30,7 +30,7 @@ One source generated 180 failures. I’d start with the source that generated 22
 ## Background
 
 - **Education** — B.S. in Cybersecurity, Kennesaw State University
-- **Credentials** — CompTIA Security+ · Google Cybersecurity Professional Certificate
+- **Credentials** — CompTIA Security+
 - **Tools I use** — Linux, Windows, Active Directory, Python, PowerShell, Splunk, Wazuh and Wireshark
 
 I’m interested in collaborating on open-source tools for network troubleshooting and threat detection. Outside of tech, I enjoy [photography and videography](https://instagram.com/ehny_b).
